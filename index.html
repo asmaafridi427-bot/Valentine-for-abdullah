@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Abdullah ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0a0a0a, #1a0008);
+    font-family: 'Segoe UI', sans-serif;
+    color: white;
+    overflow-x: hidden;
+}
+
+.container {
+    text-align: center;
+    padding: 100px 20px;
+}
+
+h1 {
+    font-size: 50px;
+    color: #800020;
+    text-shadow: 0 0 20px #800020;
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px #800020; }
+    to { text-shadow: 0 0 25px #b11226; }
+}
+
+.subtitle {
+    font-size: 20px;
+    color: #ccc;
+    margin-top: -10px;
+}
+
+.letter {
+    background: rgba(128, 0, 32, 0.15);
+    border: 1px solid #800020;
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 600px;
+    margin: 40px auto;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 30px rgba(128, 0, 32, 0.4);
+}
+
+button {
+    background: #800020;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+button:hover {
+    background: #b11226;
+    box-shadow: 0 0 20px #b11226;
+}
+
+.hidden-message {
+    margin-top: 20px;
+    display: none;
+    font-size: 18px;
+    color: #ff4d6d;
+}
+
+.heart {
+    position: fixed;
+    bottom: -10px;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+    color: #800020;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-800px); opacity: 0; }
+}
+
+footer {
+    margin-top: 100px;
+    font-size: 14px;
+    color: #555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Happy Valentine's Day</h1>
+<p class="subtitle">To The One Who Has My Heart — Abdullah</p>
+
+<div class="letter">
+    <p>
+        From the moment you became part of my life, everything started feeling different.
+        Calmer. Softer. More meaningful.
+        <br><br>
+        You are not just someone I love —
+        you are someone I pray for.
+        <br><br>
+        I don’t promise perfection,
+        but I promise loyalty,
+        respect,
+        and a heart that chooses you again and again.
+    </p>
+
+    <button onclick="showMessage()">Click for a Secret</button>
+    <div class="hidden-message" id="secret">
+        You are my peace in a loud world.
+    </div>
+</div>
+
+<footer>
+Made with love, only for you.
+</footer>
+
+</div>
+
+<script>
+function showMessage() {
+    document.getElementById("secret").style.display = "block";
+}
+
+// floating hearts
+setInterval(function() {
+    var heart = document.createElement("div");
+    heart.classList.add("heart");
+    heart.innerHTML = "❤";
+    heart.style.left = Math.random() * 100 + "vw";
+    heart.style.fontSize = (Math.random() * 20 + 10) + "px";
+    document.body.appendChild(heart);
+
+    setTimeout(function() {
+        heart.remove();
+    }, 6000);
+}, 500);
+</script>
+
+</body>
+</html>
